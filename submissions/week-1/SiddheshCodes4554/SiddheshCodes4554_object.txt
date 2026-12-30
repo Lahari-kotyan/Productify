@@ -1,0 +1,18 @@
+=== About Me ===
+Name: Siddhesh Gawade (GitHub: SiddheshCodes4554)
+Background: 2nd-year student at Ajeenkya DY Patil University. I love building things—especially practical software, tools, and clean interfaces.
+Design Interests: Minimalist UI/UX, industrial product design, subtle motion, and purposeful typography.
+Inspirations: Nothing Tech (transparent honesty and bold simplicity), Teenage Engineering (playful tactile hardware), and Dieter Rams' "less, but better" philosophy.
+
+=== My Product Discovery ===
+1. The What — My Object
+A tactile, screen-free analog Pomodoro desk timer.
+
+2. The Why — Its Purpose
+Phone timers are a trap—you unlock your phone to set a 25-minute focus timer and lose 10 minutes to notifications. This desk timer solves distraction during deep work, coding, or study sessions by turning time-blocking into a physical, glanceable habit.
+
+3. The Who — Its Audience
+Students, developers, writers, and remote workers who spend long hours at a desk and want to stay focused without keeping their phone face-up beside them.
+
+4. The Wow — Its USP
+A weighted rotary dial with satisfying magnetic clicks (no app required to start a session), an ambient low-glare LED ring that gently dims as time runs out instead of buzzing loudly, and a modular magnetic base that snaps onto a monitor stand or desk shelf. Paired with an optional companion web/app dashboard later, it can also log focus streaks passively without interrupting flow.
